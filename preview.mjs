@@ -1,0 +1,10 @@
+import {chromium} from '@playwright/test'
+const b=await chromium.launch({channel:'chrome',args:['--enable-unsafe-swiftshader']})
+const p=await b.newPage({viewport:{width:1088,height:612}})
+p.on('pageerror',e=>console.log(e.message))
+await p.goto('http://localhost:3219',{waitUntil:'domcontentloaded'})
+await p.click('#start-button',{timeout:60000})
+await p.waitForTimeout(2000)
+console.log(await p.evaluate(()=>window.__BRAMPTON__.snapshot()))
+await p.screenshot({path:'artifacts/main-north.jpg',quality:94,timeout:60000})
+await b.close()

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#121712">
+<title>Brampton / Open City</title><link rel="stylesheet" href="vendor/leaflet.css"><link rel="stylesheet" href="explorer.css">
+</head>
+<body>
+<main class="app">
+  <aside class="sidebar">
+    <a class="brand" href="./"><span class="brand-icon">B↗</span><span>BRAMPTON<small>OPEN CITY / PLAYABLE PROTOTYPE</small></span></a>
+    <div class="intro"><div class="eyebrow">43.68° N &nbsp; 79.76° W</div><h1>Your city.<br><em>Your next turn.</em></h1><p>Real streets. A different perspective.<br>Take Brampton for a drive.</p></div>
+    <div class="section-heading">YOUR RIDE <span>01</span></div>
+    <div class="ride"><div class="car-art"></div><div><strong>City runner</strong><small>COMPACT / FREE ROAM</small></div><i class="dot"></i></div>
+    <div class="section-heading destinations-heading">PICK A DESTINATION <span>↗</span></div>
+    <nav id="destinations" aria-label="Brampton destinations"></nav>
+    <div class="journey"><div class="section-heading">CITY EXPLORER <span id="visited">0 / 5</span></div><div class="progress"><span id="progress"></span></div><p id="mission">Choose a landmark and drive to its beacon.</p></div>
+    <div class="sidebar-bottom"><i class="dot"></i> REAL IMAGERY · SIMULATED DRIVING<p>Independent fan prototype. Not affiliated with Rockstar or Google. Imagery is not real-time.</p><a href="README.md" target="_blank">About this build ↗</a></div>
+  </aside>
+  <section class="world" aria-label="Brampton driving game">
+    <header><div><i class="dot"></i> FREE ROAM <span class="divider">/</span> <span id="district">DOWNTOWN BRAMPTON</span></div><div class="top-right"><a href="./" style="color:#d1f878;text-decoration:none">3D DRIVE ↗</a><span id="clock"></span><button id="help" aria-label="Show driving controls">?</button></div></header>
+    <div class="map-wrap">
+      <div id="map" aria-label="Satellite map of Brampton. Drive using W A S D or arrow keys."></div><div class="map-shade"></div>
+      <div class="map-heading"><span class="eyebrow">THE FLOWER CITY</span><h2>Brampton<span>, Ontario</span></h2><div id="map-status" role="status">Loading satellite imagery…</div></div>
+      <div class="layer-switch" aria-label="Map layers"><button id="satellite" class="active" aria-pressed="true">Satellite</button><button id="streets" aria-pressed="false">Streets</button></div>
+      <div class="map-tools"><span class="north">N<span>↑</span></span><button id="zoom-in" aria-label="Zoom in">+</button><button id="zoom-out" aria-label="Zoom out">−</button><button id="follow" class="active" aria-label="Follow car" title="Follow car (F)">⌖</button><button id="overview" aria-label="View whole Brampton" title="View whole Brampton">⊞</button></div>
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+      <div class="destination-hud" id="destination-hud" hidden><i class="dot"></i><div><small>DESTINATION</small><strong id="target-name"></strong></div><b id="target-distance"></b><button id="clear-target" aria-label="Clear destination">×</button></div>
+      <div class="drive-hud"><div class="speed"><strong id="speed">0</strong><span>KM/H</span></div><div class="gear"><b id="gear">N</b><small id="driving-state">READY TO ROAM</small></div><div class="odometer"><small>DISTANCE DRIVEN</small><strong id="distance">0.00 <span>km</span></strong></div></div>
+      <div class="control-hint"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Drive</span><span><kbd>SPACE</kbd> Brake</span><span><kbd>F</kbd> Follow</span><button id="reset">Reset car ↺</button></div>
+      <div class="touch-controls" aria-label="Touch driving controls"><button data-key="w" aria-label="Accelerate">↑</button><div><button data-key="a" aria-label="Steer left">←</button><button data-key="s" aria-label="Reverse">↓</button><button data-key="d" aria-label="Steer right">→</button><button data-key=" " aria-label="Brake">■</button></div></div>
+      <div class="map-error" id="map-error" hidden><strong>The map couldn’t load.</strong><p>Check your internet connection and reload to start exploring.</p><button onclick="location.reload()">Try again</button></div>
+    </div>
+    <footer><i class="dot"></i><span id="coordinates">43.6854° N, 79.7600° W</span><span class="footer-right">CLICK MAP TO SET A BEACON &nbsp; ↗</span></footer>
+  </section>
+</main>
+<script src="vendor/leaflet.js"></script><script src="explorer.js"></script>
+</body></html>

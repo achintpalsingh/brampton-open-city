@@ -1,0 +1,366 @@
+[
+  {
+    "path": "phase0/cars/muscle-coupe.glb",
+    "source": "https://vinish.dev/free-3d-models/realistic-cars",
+    "license": "CC BY 4.0 · vinish.dev · in-engine material edits and simplified derivatives",
+    "bytes": 4087004,
+    "sha256": "f3fc9864f2850c3cd62e9655f8529ce2a0641f1b863b9a9c1196dc4a9c9fc890"
+  },
+  {
+    "path": "phase0/cars/muscle-coupe-near.glb",
+    "source": "https://vinish.dev/free-3d-models/realistic-cars",
+    "license": "CC BY 4.0 · vinish.dev · in-engine material edits and simplified derivatives",
+    "bytes": 5544524,
+    "sha256": "f1c05acad12a29a1a595e2444a502ed93a89da82fea15718b3d70d546728b576"
+  },
+  {
+    "path": "phase0/cars/muscle-coupe-far.glb",
+    "source": "https://vinish.dev/free-3d-models/realistic-cars",
+    "license": "CC BY 4.0 · vinish.dev · in-engine material edits and simplified derivatives",
+    "bytes": 1564616,
+    "sha256": "111e99dc48b1cdb8ab4a65b0a5bff979d7c06afbed701e5758450d54b8cf2bb0"
+  },
+  {
+    "path": "phase0/cars/luxury-suv.glb",
+    "source": "https://vinish.dev/free-3d-models/realistic-cars",
+    "license": "CC BY 4.0 · vinish.dev · in-engine material edits and simplified derivatives",
+    "bytes": 4459420,
+    "sha256": "40990c9f7c06e5407d8f52186ec2a393322e339acfaf88cd8a50e382daa5f8b8"
+  },
+  {
+    "path": "phase0/cars/luxury-suv-near.glb",
+    "source": "https://vinish.dev/free-3d-models/realistic-cars",
+    "license": "CC BY 4.0 · vinish.dev · in-engine material edits and simplified derivatives",
+    "bytes": 5929200,
+    "sha256": "46f8d3abcea4f77250a62ba2c1d18e0b8e41013dff9b7726b16ff12b44248275"
+  },
+  {
+    "path": "phase0/cars/luxury-suv-far.glb",
+    "source": "https://vinish.dev/free-3d-models/realistic-cars",
+    "license": "CC BY 4.0 · vinish.dev · in-engine material edits and simplified derivatives",
+    "bytes": 1438800,
+    "sha256": "b8c98918fce7f6e23de014bff14a078edeb1788a25ebc1e93d3c22e769f026c6"
+  },
+  {
+    "path": "phase0/cars/sport-sedan.glb",
+    "source": "https://vinish.dev/free-3d-models/realistic-cars",
+    "license": "CC BY 4.0 · vinish.dev · in-engine material edits and simplified derivatives",
+    "bytes": 3978040,
+    "sha256": "f17f4ab1b646743e5593266262b447744ea82aaf096d8a24863b1010bab6d7bf"
+  },
+  {
+    "path": "phase0/cars/sport-sedan-near.glb",
+    "source": "https://vinish.dev/free-3d-models/realistic-cars",
+    "license": "CC BY 4.0 · vinish.dev · in-engine material edits and simplified derivatives",
+    "bytes": 5739336,
+    "sha256": "056a1c58f33de2bf031240b508b05795decc9281b44332b59bf0c63bcbe93655"
+  },
+  {
+    "path": "phase0/cars/sport-sedan-far.glb",
+    "source": "https://vinish.dev/free-3d-models/realistic-cars",
+    "license": "CC BY 4.0 · vinish.dev · in-engine material edits and simplified derivatives",
+    "bytes": 1809724,
+    "sha256": "22967f7d047a84b9dd524527d4baf97c63fbaf15899375293236714ebfda392a"
+  },
+  {
+    "path": "phase0/cars/black-sedan-car.glb",
+    "source": "https://mint.gg/free-3d-models/black-sedan-car",
+    "license": "CC0",
+    "bytes": 1864892,
+    "sha256": "ed598c0e29afe7ab97c3da7d028e184c8a3886ce7146d808bba387c8a2783b1d"
+  },
+  {
+    "path": "phase0/cars/blue-hatchback-car.glb",
+    "source": "https://mint.gg/free-3d-models/blue-hatchback-car",
+    "license": "CC0",
+    "bytes": 1681056,
+    "sha256": "c6101adf77792ef7932049ec9828a8a87348ee7f0d35e382fc43cfb3361f6c35"
+  },
+  {
+    "path": "phase0/cars/gray-crossover-suv.glb",
+    "source": "https://mint.gg/free-3d-models/gray-crossover-suv",
+    "license": "CC0",
+    "bytes": 1996980,
+    "sha256": "7c25fd9eacce1fd243f268b446086ba296400128bd85ceca126a5b162bde7077"
+  },
+  {
+    "path": "phase0/cars/silver-sedan-car.glb",
+    "source": "https://mint.gg/free-3d-models/silver-sedan-car",
+    "license": "CC0",
+    "bytes": 2008392,
+    "sha256": "2d8ddf500d0c52fba30eb434afc0cf8d1efec6136ce9acc344c4c94a64041e63"
+  },
+  {
+    "path": "phase0/cars/white-luxury-suv.glb",
+    "source": "https://mint.gg/free-3d-models/white-luxury-suv",
+    "license": "CC0",
+    "bytes": 2182536,
+    "sha256": "4a1b2e7ec25325732bb52943f3795e78db07be42d961d3bf4c3c804660d17047"
+  },
+  {
+    "path": "phase0/pbr/aerial_grass_rock-arm.jpg",
+    "source": "https://polyhaven.com/a/aerial_grass_rock",
+    "license": "CC0",
+    "bytes": 216829,
+    "sha256": "95d8f5180bafaab3f76c394cee3dca9b4f8ca6531281c00c4a06e4485d0ab956"
+  },
+  {
+    "path": "phase0/pbr/aerial_grass_rock-Diffuse.jpg",
+    "source": "https://polyhaven.com/a/aerial_grass_rock",
+    "license": "CC0",
+    "bytes": 666655,
+    "sha256": "57b8041bfe0d0f01430e4dbaad45e7ddddf0a9fc97317f90dbc51f7b0d9e1b5d"
+  },
+  {
+    "path": "phase0/pbr/aerial_grass_rock-nor_gl.jpg",
+    "source": "https://polyhaven.com/a/aerial_grass_rock",
+    "license": "CC0",
+    "bytes": 904956,
+    "sha256": "1aa3e23bff453f152e089b9f83aa36b4901651e019f7e2ca01d5331a9bbbda78"
+  },
+  {
+    "path": "phase0/pbr/asphalt_02-arm.jpg",
+    "source": "https://polyhaven.com/a/asphalt_02",
+    "license": "CC0",
+    "bytes": 296770,
+    "sha256": "56bd8e591a3db579846fcb5185f60b0651e0bd4ea85c3529c339e6746243c9cf"
+  },
+  {
+    "path": "phase0/pbr/asphalt_02-Diffuse.jpg",
+    "source": "https://polyhaven.com/a/asphalt_02",
+    "license": "CC0",
+    "bytes": 731707,
+    "sha256": "1aa5ce99f58a625c71d48cfc3e68b65ca85ccb00f39e045c0a928608a0ea25ed"
+  },
+  {
+    "path": "phase0/pbr/asphalt_02-nor_gl.jpg",
+    "source": "https://polyhaven.com/a/asphalt_02",
+    "license": "CC0",
+    "bytes": 1240122,
+    "sha256": "42a1c381b53204e83a982db2864479a30bc127bbdeebb1006f8ee51bff099df3"
+  },
+  {
+    "path": "phase0/pbr/brick_wall_001-arm.jpg",
+    "source": "https://polyhaven.com/a/brick_wall_001",
+    "license": "CC0",
+    "bytes": 123384,
+    "sha256": "8e6ab4cecd82c4305c9511065b0795bd579df89df8364a76a7359c1278bed38d"
+  },
+  {
+    "path": "phase0/pbr/brick_wall_001-Diffuse.jpg",
+    "source": "https://polyhaven.com/a/brick_wall_001",
+    "license": "CC0",
+    "bytes": 574381,
+    "sha256": "6a1233ec0186703de830354d89f122991e61e67fb67e0846c7eaf6c5aefea902"
+  },
+  {
+    "path": "phase0/pbr/brick_wall_001-nor_gl.jpg",
+    "source": "https://polyhaven.com/a/brick_wall_001",
+    "license": "CC0",
+    "bytes": 295279,
+    "sha256": "8afbe3919308b168a6b7235fe7b930f670cfffa1a34de39ee790d55c9d7bda09"
+  },
+  {
+    "path": "phase0/pbr/concrete_pavement-arm.jpg",
+    "source": "https://polyhaven.com/a/concrete_pavement",
+    "license": "CC0",
+    "bytes": 802384,
+    "sha256": "2895506708adad25d64c3d7c3d0f922a6df0468af4a9afe3d5d3a0fb35bb3afd"
+  },
+  {
+    "path": "phase0/pbr/concrete_pavement-Diffuse.jpg",
+    "source": "https://polyhaven.com/a/concrete_pavement",
+    "license": "CC0",
+    "bytes": 926197,
+    "sha256": "70d3ff969a7421c7ae057b5d16386d11f5e59c6740db643352e1039413f419c4"
+  },
+  {
+    "path": "phase0/pbr/concrete_pavement-nor_gl.jpg",
+    "source": "https://polyhaven.com/a/concrete_pavement",
+    "license": "CC0",
+    "bytes": 1184345,
+    "sha256": "a5009e409ff0f7b2d19e1316fe5e2b2b4f28e4a6b79990a664be69d4e8a0e690"
+  },
+  {
+    "path": "phase0/pbr/concrete_pavement_02-arm.jpg",
+    "source": "https://polyhaven.com/a/concrete_pavement_02",
+    "license": "CC0",
+    "bytes": 613636,
+    "sha256": "544908f84d1ba795a5a7cc843dbf9b35a91d7e24e8c4127a41ae4bdebc06ca80"
+  },
+  {
+    "path": "phase0/pbr/concrete_pavement_02-Diffuse.jpg",
+    "source": "https://polyhaven.com/a/concrete_pavement_02",
+    "license": "CC0",
+    "bytes": 1052909,
+    "sha256": "e129ee6b59b6ed7f65b4c4c5ba9eb583d13d040ec26bef5d5d4e0080fe342e7a"
+  },
+  {
+    "path": "phase0/pbr/concrete_pavement_02-nor_gl.jpg",
+    "source": "https://polyhaven.com/a/concrete_pavement_02",
+    "license": "CC0",
+    "bytes": 1212387,
+    "sha256": "26c09320b3373da7f55edb8165562f16d36c07161c9c715787a09daf5910450c"
+  },
+  {
+    "path": "phase0/pbr/daylight.hdr",
+    "source": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+    "license": "CC0",
+    "bytes": 5451493,
+    "sha256": "5244534e9cf5b606f2ff513aa00ddb161b0a4826ffd88a0d3bd03ac29247d198"
+  },
+  {
+    "path": "phase0/pbr/large_sandstone_blocks-arm.jpg",
+    "source": "https://polyhaven.com/a/large_sandstone_blocks",
+    "license": "CC0",
+    "bytes": 690450,
+    "sha256": "dddb167a8616b8a280a104014ab7a8bc761b3af3b18d88df315944405389f1cf"
+  },
+  {
+    "path": "phase0/pbr/large_sandstone_blocks-Diffuse.jpg",
+    "source": "https://polyhaven.com/a/large_sandstone_blocks",
+    "license": "CC0",
+    "bytes": 750937,
+    "sha256": "2ad242551c841b0c3227bdaec693acc4a4fff3fee6a9576aa501310af2595ee9"
+  },
+  {
+    "path": "phase0/pbr/large_sandstone_blocks-nor_gl.jpg",
+    "source": "https://polyhaven.com/a/large_sandstone_blocks",
+    "license": "CC0",
+    "bytes": 714290,
+    "sha256": "7b258af6729615a78aff76ceaa153b23011bd1df39b370b7a7e06ad6193b5d82"
+  },
+  {
+    "path": "assets/tree_small_02/tree_small_02.mesh",
+    "source": "https://polyhaven.com/a/tree_small_02",
+    "license": "CC0",
+    "bytes": 838204,
+    "sha256": "ace7bb01bccd25de24a3d9fc0f2f27dfbfd92d41ba41dff94afb8e00c0447787"
+  },
+  {
+    "path": "assets/tree_small_02/textures/tree_small_02_arm_1k.jpg",
+    "source": "https://polyhaven.com/a/tree_small_02",
+    "license": "CC0",
+    "bytes": 708242,
+    "sha256": "891c5a1bb124292984b01558e9f2b0302d27d2fa3ccf9dfc6c34f9ea4ca24e6c"
+  },
+  {
+    "path": "assets/tree_small_02/textures/tree_small_02_branch_arm_1k.jpg",
+    "source": "https://polyhaven.com/a/tree_small_02",
+    "license": "CC0",
+    "bytes": 375732,
+    "sha256": "8968b46d76c67da09ebbf4eed04b8123c9e0ddf5b55d123968b35b32aa76d27a"
+  },
+  {
+    "path": "assets/tree_small_02/textures/tree_small_02_branch_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/tree_small_02",
+    "license": "CC0",
+    "bytes": 449977,
+    "sha256": "a71b768e330c0c6cca097e30314f6b4e842ef724a1370f6aab14b4434eec64cb"
+  },
+  {
+    "path": "assets/tree_small_02/textures/tree_small_02_branch_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/tree_small_02",
+    "license": "CC0",
+    "bytes": 581596,
+    "sha256": "a2efae9e7fede259601188cd5cb7e561fc502bd87e04d862a9532b2d8e647a62"
+  },
+  {
+    "path": "assets/tree_small_02/textures/tree_small_02_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/tree_small_02",
+    "license": "CC0",
+    "bytes": 863246,
+    "sha256": "4e0093f407b3a1120a36de49a48ebe5a465a9a9b77e361c7a3e66866e115e404"
+  },
+  {
+    "path": "assets/tree_small_02/textures/tree_small_02_leaves_arm_1k.jpg",
+    "source": "https://polyhaven.com/a/tree_small_02",
+    "license": "CC0",
+    "bytes": 633698,
+    "sha256": "71f81374daf5a8f3e6eb2c694264a1769fdb0bea508178e4105618eecea83c3e"
+  },
+  {
+    "path": "assets/tree_small_02/textures/tree_small_02_leaves_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/tree_small_02",
+    "license": "CC0",
+    "bytes": 340003,
+    "sha256": "261e7d7a5ac7d2e16ea8823ff8510be8f3f615999724232994039ad2885e5c36"
+  },
+  {
+    "path": "assets/tree_small_02/textures/tree_small_02_leaves_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/tree_small_02",
+    "license": "CC0",
+    "bytes": 681604,
+    "sha256": "8c72e04fb23e16ae1df79c01385a638473d1dd4dede3d51e83d70153c129f09b"
+  },
+  {
+    "path": "assets/tree_small_02/textures/tree_small_02_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/tree_small_02",
+    "license": "CC0",
+    "bytes": 1228646,
+    "sha256": "9c83be074c950ea1b94c732c0c0291b53b9ba357f932d378bafe3ca3b4418871"
+  },
+  {
+    "path": "assets/street_lamp_01/street_lamp_01.mesh",
+    "source": "https://polyhaven.com/a/street_lamp_01",
+    "license": "CC0",
+    "bytes": 175164,
+    "sha256": "dd4f79d95f5d6be90780abbb4655044d28791c02747ee1392a0796283c1248f2"
+  },
+  {
+    "path": "assets/street_lamp_01/textures/street_lamp_01_arm_1k.jpg",
+    "source": "https://polyhaven.com/a/street_lamp_01",
+    "license": "CC0",
+    "bytes": 664324,
+    "sha256": "4b5487a6c7ee300c3cf5449629e01c35409e5c7ac1695edb9fe69d4821853c7c"
+  },
+  {
+    "path": "assets/street_lamp_01/textures/street_lamp_01_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/street_lamp_01",
+    "license": "CC0",
+    "bytes": 307889,
+    "sha256": "3e9d3471b33eb1f8075ed741c2b1932103598626d057ca12ef38005ea5fcb165"
+  },
+  {
+    "path": "assets/street_lamp_01/textures/street_lamp_01_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/street_lamp_01",
+    "license": "CC0",
+    "bytes": 438623,
+    "sha256": "172af0fd7ed4999e9f520b9f56e1f357a6dba87adbd7b8aa87e0a0b95840c63d"
+  },
+  {
+    "path": "phase0/core.json",
+    "source": "https://www.openstreetmap.org/copyright",
+    "license": "ODbL-1.0",
+    "bytes": 188618,
+    "sha256": "7185e36e557db2f15d8c52c3b8799160d95d66f2170e29f5ba72cc63688a25fe"
+  },
+  {
+    "path": "assets/shops.png",
+    "source": "ImageGen generated for project",
+    "license": "Generated artwork",
+    "bytes": 3267921,
+    "sha256": "3ce531eed1fe00178e168e6944721e90e87abbe64baf7691205a25c11959611d"
+  },
+  {
+    "path": "phase0/fronts.png",
+    "source": "ImageGen generated for project",
+    "license": "Generated artwork",
+    "bytes": 3169232,
+    "sha256": "4a516d0b52875d3627b5959098ca1410e8348892fc4a12238534d24154a6e021"
+  },
+  {
+    "path": "vendor/three.module.js",
+    "source": "https://github.com/mrdoob/three.js",
+    "license": "MIT",
+    "bytes": 603113,
+    "sha256": "c8211c69345d2e9949dc7a8ac969380497aa0600a5a8ac6a459c8cd02dd9cb8a"
+  },
+  {
+    "path": "phase0/cars/loader.mjs",
+    "source": "https://github.com/mrdoob/three.js",
+    "license": "MIT",
+    "bytes": 45607,
+    "sha256": "4525c3ca6c27f4354d2c72e19db5ea027abbbe866fddac773fbdd8dd030080f0"
+  }
+]

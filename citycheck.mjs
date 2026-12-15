@@ -1,0 +1,15 @@
+import {chromium} from '@playwright/test'
+const b=await chromium.launch({channel:'chrome',args:['--enable-unsafe-swiftshader']})
+const p=await b.newPage({viewport:{width:1280,height:720}})
+p.on('pageerror',e=>console.log(e.message))
+await p.goto('http://localhost:3219/?city',{waitUntil:'domcontentloaded'})
+await p.waitForFunction(()=>window.__BRAMPTON__?.snapshot().chunks>=9)
+await p.waitForTimeout(2000)
+console.log(await p.evaluate(()=>window.__BRAMPTON__.snapshot()))
+await p.screenshot({path:'artifacts/four-corners.jpg',quality:94,timeout:60000})
+await p.goto('http://localhost:3219/?city&shops',{waitUntil:'domcontentloaded'})
+await p.waitForFunction(()=>window.__BRAMPTON__?.snapshot().chunks>=9)
+await p.waitForTimeout(1800)
+await p.screenshot({path:'artifacts/west-side.jpg',quality:94,timeout:60000})
+await b.close()
+

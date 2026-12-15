@@ -1,0 +1,16 @@
+import fs from 'node:fs';
+const SIZE=600,origin={lat:43.6855,lon:-79.7605},lonScale=111320*Math.cos(origin.lat*Math.PI/180),tiles=new Map();
+const xy=p=>({x:(p.lon-origin.lon)*lonScale,z:-(p.lat-origin.lat)*111320});
+const gps=p=>({lon:+(origin.lon+p.x/lonScale).toFixed(7),lat:+(origin.lat-p.z/111320).toFixed(7)});
+function put(x,z,f){const key=`${x}_${z}`;if(!tiles.has(key))tiles.set(key,[]);tiles.get(key).push(f);}
+function clip(a,b,x,z){let low=0,high=1;const dx=b.x-a.x,dz=b.z-a.z;for(const [p,q]of[[-dx,a.x-x*SIZE],[dx,(x+1)*SIZE-a.x],[-dz,a.z-z*SIZE],[dz,(z+1)*SIZE-a.z]]){if(!p){if(q<0)return null;continue;}const r=q/p;if(p<0)low=Math.max(low,r);else high=Math.min(high,r);if(low>high)return null;}return [{x:a.x+dx*low,z:a.z+dz*low},{x:a.x+dx*high,z:a.z+dz*high}];}
+const names={St:'Street',Rd:'Road',Dr:'Drive',Ave:'Avenue',Blvd:'Boulevard',Cres:'Crescent',Crt:'Court',Pkwy:'Parkway',Hwy:'Highway',Ln:'Lane'};
+const title=s=>(s||'Local street').toLowerCase().replace(/\b\w/g,c=>c.toUpperCase()).replace(/\b(St|Rd|Dr|Ave|Blvd|Cres|Crt|Pkwy|Hwy|Ln)\b/g,s=>names[s]).replace(/\b(N|S|E|W)$/g,s=>({N:'North',S:'South',E:'East',W:'West'})[s]);
+const classes={'MAJOR ARTERIAL':'primary','MINOR ARTERIAL':'secondary',COLLECTOR:'tertiary',LOCAL:'residential',PRIVATE:'service',LANE:'service',HIGHWAY:'motorway'};
+let roadCount=0,buildingCount=0;
+for(const f of JSON.parse(fs.readFileSync('data/city-roads.json')).features){if(['PROPOSED','TOPSOIL STRIPPING & GRADING'].includes(f.attributes.CONSTRUC_STATUS))continue;roadCount++;for(const path of f.geometry.paths){const points=path.map(p=>xy({lon:p[0],lat:p[1]})),parts=new Map();for(let i=1;i<points.length;i++){const a=points[i-1],b=points[i];for(let x=Math.floor(Math.min(a.x,b.x)/SIZE);x<=Math.floor(Math.max(a.x,b.x)/SIZE);x++)for(let z=Math.floor(Math.min(a.z,b.z)/SIZE);z<=Math.floor(Math.max(a.z,b.z)/SIZE);z++){const clipped=clip(a,b,x,z);if(!clipped||Math.hypot(clipped[1].x-clipped[0].x,clipped[1].z-clipped[0].z)<.05)continue;const key=`${x}_${z}`;if(!parts.has(key))parts.set(key,[]);const sections=parts.get(key),last=sections.at(-1);if(last&&Math.hypot(last.at(-1).x-clipped[0].x,last.at(-1).z-clipped[0].z)<.05)last.push(clipped[1]);else sections.push(clipped);}}
+for(const [key,sections]of parts){const [x,z]=key.split('_').map(Number);for(const section of sections)put(x,z,{id:'city-'+f.attributes.OBJECTID,tags:{highway:classes[f.attributes.ROAD_CLASSIFICATION]||'service',name:title(f.attributes.SEARCH_NAME)},geometry:section.map(gps)});}}}
+const osm=JSON.parse(fs.readFileSync('data/brampton.json','utf8').replace(/^\uFEFF/,''));
+for(const f of osm.elements){if(f.tags.highway)continue;const pts=f.geometry.map(xy),x=Math.floor(pts.reduce((n,p)=>n+p.x,0)/pts.length/SIZE),z=Math.floor(pts.reduce((n,p)=>n+p.z,0)/pts.length/SIZE);put(x,z,f);if(f.tags.building)buildingCount++;}
+fs.mkdirSync('data/world',{recursive:true});for(const [key,elements]of tiles)fs.writeFileSync(`data/world/${key}.json`,JSON.stringify({elements}));
+fs.writeFileSync('data/world/manifest.json',JSON.stringify({version:1,size:SIZE,origin,tiles:[...tiles.keys()],roadCount,buildingCount,boundary:JSON.parse(fs.readFileSync('data/city-boundary.json')).features[0].geometry.rings[0]}));console.log(`Built ${tiles.size} chunks, ${roadCount} official streets, ${buildingCount} downtown buildings`);

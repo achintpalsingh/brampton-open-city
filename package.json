@@ -1,0 +1,16 @@
+{
+  "name": "brampton-street-drive",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.cjs",
+    "build": "esbuild main.js --bundle --format=iife --target=es2020 --minify --outfile=game.js",
+    "test": "node --test driving.test.mjs vehicle.test.mjs",
+    "test:scene": "node scripts/scene-smoke.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "esbuild": "0.27.0"
+  }
+}
